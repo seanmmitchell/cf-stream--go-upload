@@ -1,6 +1,6 @@
 module cfsgo
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/eventials/go-tus v0.0.0-20220610120217-05d0564bb571
@@ -18,5 +18,5 @@ require (
 	github.com/wzshiming/ctc v1.2.3 // indirect
 	github.com/wzshiming/winseq v0.0.0-20200720163736-7fa652d2b50e // indirect
 	golang.org/x/sys v0.33.0 // indirect
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
